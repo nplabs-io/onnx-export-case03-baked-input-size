@@ -1,0 +1,11 @@
+# Install torch first (CPU build, small download):
+#   python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cpu
+# then: python -m pip install -r requirements.txt
+torch==2.11.0
+torchvision==0.26.0
+onnx==1.24.0
+onnxscript==0.7.2
+onnxruntime==1.27.0
+ultralytics==8.4.250
+numpy==2.4.4
+pillow==12.1.1
